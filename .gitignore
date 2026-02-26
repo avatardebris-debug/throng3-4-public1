@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# References (third-party)
+references/
+deep_rl_zoo-main/
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PUBLIC RELEASE — Exclude large files, personal data, Tetra dialogue artifacts
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Secrets / environment
+.env
+.env.local
+
+# Archive (OpenClaw source copy, old docs)
+archive/
+
+# Experiments — large data files
+experiments/replay_db.sqlite
+experiments/experiments.db
+experiments/save_states/
+experiments/logs/
+experiments/overnight_run.log
+experiments/atari_events/
+experiments/consolidation/
+experiments/montezuma_trajectories/
+experiments/auto_metric_test.jsonl
+experiments/auto_metric_test_output.txt
+
+# Experiments — Tetra-generated / dialogue artifacts
+experiments/tetra_archive/
+experiments/tetra_brief.json
+experiments/tetra_inbox_dummy.json
+experiments/atari_brief.json
+experiments/atari_brief_cron.json
+experiments/atari_active_ops.json
+experiments/crossgame_brief.json
+experiments/crossgame_inbox.json
+experiments/atari_hypotheses.json
+experiments/subgoal_candidates.json
+
+# Model weights (large binaries)
+experiments/weights_*.npz
+experiments/threat_estimator_*.npz
+experiments/wide_multigame/
+experiments/test_baselines/
+benchmark_results/
+
+# State / local runtime
+state/
+*.log
+
+# Temp inspection files
+_inspect_*.py
+_db_report.txt
+_check_*.py
+_parse_*.py
